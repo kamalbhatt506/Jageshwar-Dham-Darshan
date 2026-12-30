@@ -1,0 +1,7 @@
+{
+  "name": "Jageshwar Dham Virtual Darshan",
+  "description": "A peaceful 3D open-world virtual exploration inspired by the historic Jageshwar Dham temple complex in Almora district, Uttarakhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+]
